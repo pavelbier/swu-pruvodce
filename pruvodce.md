@@ -20,7 +20,7 @@ V březnu 2025 pak další rok začala edice Jump To Lightspeed (JTL), v létě 
 
 Třetí rok v březnu 2026 odstartovala edice Lawless Time (LAW), jejíž karty už mají na sobě označení písmenem B. Tu v červenci doplnila edice Ashes of the Empire (ASH) a v říjnu edice Homeworlds (HMW). V listopadu ji pak uzavřela nová speciální miniedice Icons (IC27).
 
-![Přehled edic SWU a jejich rozdělení do rotací A a B](images/rotace_11_26.jpg)
+![Přehled edic SWU a jejich rozdělení do rotací A a B](images/rotace_02_27.jpg)
 
 ## Formáty hraní
 
