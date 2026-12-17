@@ -67,7 +67,7 @@ Na podzim 2026 vyšla menší edice Icons, která nebyla již nějak tematicky v
 
 Od edice Legacy of Skywalker (SKY) dojde k dalším změnám v obsahu boosterů i distribuci vzácných karet. Prestige karty budou nově vycházet výhradně ve foilové a číslované foilové (Serialized) variantě, přičemž běžné nefoilové verze zcela skončí. V klasických boosterech bude průměrně jedna Prestige karta na celý booster box (BB). U Carbonite boosterů bude navíc malá šance na druhou Prestige kartu, přičemž průměrně připadne jedna taková karta na Carbonite booster box. Carbonite boostery budou nově garantovat jednu HS foil vzácnou či legendární kartu (HS foil R/L) a výrazně se zvýší i šance na získání druhé takové karty.
 
-Další zásadní změnou je přesunutí karet nejvyšší vzácnosti (S) výhradně do Carbonite boosterů, kde budou dostupné v hyperspace či hyperspace foilové variantě, a do speciálních Spotlight produktů. Změní se také celkové zastoupení vzácností v sadě: počet neběžných (U) karet klesne z původních 60 na 50, zatímco počet legendárních (L) karet vzroste z 20 na 25. Novinkou budou také tři speciální Showcase karty jednotek (unit), které budou mít ještě vyšší vzácnost než dosavadní Showcase verze leaderů. Na rozdíl od nich se však budou objevovat v klasických boosterech.
+Další změnou je přesunutí S karet výhradně do Carbonite boosterů, kde budou dostupné v HS či HS foilové variantě. Změní se také celkové zastoupení vzácností v sadě: počet neběžných (U) karet klesne z původních 60 na 50, zatímco počet legendárních (L) karet vzroste z 20 na 25. Novinkou budou také tři speciální Showcase karty jednotek (unit), které budou mít ještě vyšší vzácnost než dosavadní Showcase verze leaderů. Na rozdíl od nich se však budou objevovat v klasických boosterech.
 
 ### Cardmarket
 
