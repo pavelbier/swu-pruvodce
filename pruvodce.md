@@ -20,6 +20,8 @@ V březnu 2025 pak další rok začala edice Jump To Lightspeed (JTL), v létě 
 
 Třetí rok v březnu 2026 odstartovala edice Lawless Time (LAW), jejíž karty už mají na sobě označení písmenem B. Tu v červenci doplnila edice Ashes of the Empire (ASH) a v říjnu edice Homeworlds (HMW). V listopadu ji pak uzavřela nová speciální miniedice Icons (IC27).
 
+Další v plánu je edice **Legacy of Skywalker**, která bude první edicí rotace C a měla by vyjít v únoru 2027.
+
 ![Přehled edic SWU a jejich rozdělení do rotací A a B](images/rotace_02_27.jpg)
 
 ## Formáty hraní
@@ -62,6 +64,10 @@ Od edice LAW došlo k výraznějším změnám. Přestaly se úplně dělat foil
 U Carbonite se pak snížila pravděpodobnost, že bude obsahovat showcase kartu (téměř třikrát), ale zvedl se počet HS foil a HS karet.
 
 Na podzim 2026 vyšla menší edice Icons, která nebyla již nějak tematicky vedená a nebyla použitelná pro limited formát. Její booster obsahuje jen devět karet a každý booster nemusí obsahovat leader kartu. Počty případných U,R,L karet zůstal zachován, jen booster obsahuje menší počet C karet.
+
+Od edice Legacy of Skywalker (SKY) dojde k dalším změnám v obsahu boosterů i distribuci vzácných karet. Prestige karty budou nově vycházet výhradně ve foilové a číslované foilové (Serialized) variantě, přičemž běžné nefoilové verze zcela skončí. V klasických boosterech bude průměrně jedna Prestige karta na celý booster box (BB). U Carbonite boosterů bude navíc malá šance na druhou Prestige kartu, přičemž průměrně připadne jedna taková karta na Carbonite booster box. Carbonite boostery budou nově garantovat jednu HS foil vzácnou či legendární kartu (HS foil R/L) a výrazně se zvýší i šance na získání druhé takové karty.
+
+Další zásadní změnou je přesunutí karet nejvyšší vzácnosti (S) výhradně do Carbonite boosterů, kde budou dostupné v hyperspace či hyperspace foilové variantě, a do speciálních Spotlight produktů. Změní se také celkové zastoupení vzácností v sadě: počet neběžných (U) karet klesne z původních 60 na 50, zatímco počet legendárních (L) karet vzroste z 20 na 25. Novinkou budou také tři speciální Showcase karty jednotek (unit), které budou mít ještě vyšší vzácnost než dosavadní Showcase verze leaderů. Na rozdíl od nich se však budou objevovat v klasických boosterech.
 
 ### Cardmarket
 
