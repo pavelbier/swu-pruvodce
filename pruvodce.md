@@ -156,4 +156,4 @@ Pořadatelé turnajů pak často jejich průběh streamují a komentují a tento
 - [https://petranaki.net](https://petranaki.net)
 
 ------------------------------------------
-*Aktualizováno v listopadu 2026*
+*Aktualizováno v prosinci 2026*
