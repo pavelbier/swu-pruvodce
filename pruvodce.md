@@ -26,7 +26,7 @@ Další v plánu je edice **Legacy of Skywalker**, která bude první edicí rot
 
 ## Formáty hraní
 
-Nejčastější styl hraní je duel dvou hráčů, který se dá rozdělit na dvou specifických formáty a to **Constructed** a **Limited**. V Constructed hrají hráči se svými připravenými balíčky, kdežto v Limited si balíček teprve na akci vytvářejí z karet, které na místě rozbalí.
+Nejčastější styl hraní je duel dvou hráčů, který se dá rozdělit na dva specifické formáty a to **Constructed** a **Limited**. V Constructed hrají hráči se svými připravenými balíčky, kdežto v Limited si balíček teprve na akci vytvářejí z karet, které na místě rozbalí.
 
 Co se týče Constructed, tak zde obecně platí, že se hraje s balíčkem o padesáti kartách, který může využívat maximálně tři stejné karty. Za hlavní a nejhranější směr se dá považovat formát **Premier**, ve kterém se smí používat jen karty z posledních dvou aktuálních rotací. V této době je tak možné používat karty z rotace A a B. První tři edice (ještě bez označení) nejsou v tomto formátu povolené. 
 K tomu, aby šlo starší karty i nadále používat, je určen hlavně, ale nejen, formát **Eternal**, kde je možné hrát karty všech edicí dohromady.
