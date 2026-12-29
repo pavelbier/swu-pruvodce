@@ -153,6 +153,8 @@ Pořadatelé turnajů pak často jejich průběh streamují a komentují a tento
 - [https://www.swuniversity.net/puzzles](https://www.swuniversity.net/puzzles)
 - [https://swuforge.com/](https://swuforge.com/)
 - [https://games-hub.gg/star-wars-unlimited-cz-sk-liga-2026-2027/](https://games-hub.gg/star-wars-unlimited-cz-sk-liga-2026-2027/)
+- [https://swoolab.com/](https://swoolab.com/)
+- [https://starflash.app/](https://starflash.app/)
 - [https://petranaki.net](https://petranaki.net)
 
 ------------------------------------------
